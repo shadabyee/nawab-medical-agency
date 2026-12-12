@@ -1,0 +1,1 @@
+window.NAWAB={"url":"https://cdacfomyjsjodxzaszjr.supabase.co","key":"sb_publishable_E65qLpdtVozYyYewkr8GcQ_wee3WV39"};
